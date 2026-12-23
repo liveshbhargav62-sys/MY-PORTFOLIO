@@ -251,3 +251,145 @@ footer {
 .contact-info a:hover {
     text-decoration: underline;
 }
+
+/* MOBILE MENU BUTTON */
+
+#menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* THEME BUTTON */
+
+#theme-btn {
+    background: #2563EB;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+/* CONTACT FORM */
+
+#contact-form {
+    max-width: 500px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    background: #1E293B;
+    color: white;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#contact-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#contact-form button {
+    cursor: pointer;
+}
+
+#form-status {
+    color: #60A5FA;
+    margin: 15px;
+}
+
+/* BACK TO TOP */
+
+#top-btn {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 99;
+}
+
+/* LIGHT MODE */
+
+body.light-mode {
+    background: #F1F5F9;
+    color: #172554;
+}
+
+body.light-mode header,
+body.light-mode footer,
+body.light-mode #contact {
+    background: #FFFFFF;
+    color: #172554;
+}
+
+body.light-mode nav a {
+    color: #172554;
+}
+
+body.light-mode .project-card,
+body.light-mode .skill {
+    background: white;
+    color: #172554;
+    border-color: #CBD5E1;
+}
+
+body.light-mode #contact-form input,
+body.light-mode #contact-form textarea {
+    background: white;
+    color: #172554;
+    border-color: #CBD5E1;
+}
+
+body.light-mode #about p,
+body.light-mode .project-card p {
+    color: #475569;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    #menu-btn {
+        display: block;
+    }
+
+    header {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    #navbar {
+        display: none;
+        width: 100%;
+    }
+
+    #navbar.active {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #navbar a {
+        margin: 5px;
+    }
+
+}
