@@ -1,149 +1,253 @@
-<!DOCTYPE html>
-<html lang="en">
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+html {
+    scroll-behavior: smooth;
+}
 
-    <title>Livesh Sharma | Web Developer</title>
+body {
+    font-family: Arial, sans-serif;
+    background: #090D18;
+    color: #FFFFFF;
+}
 
-    <link rel="stylesheet" href="style.css">
-</head>
+/* Navigation */
 
-<body>
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #111827;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
 
-    <!-- Navigation -->
-    <header>
-        <h2 class="logo">LIVESH<span>.</span></h2>
+.logo {
+    font-size: 26px;
+    letter-spacing: 2px;
+}
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+.logo span {
+    color: #3B82F6;
+}
 
+nav a {
+    color: #CBD5E1;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
 
-    <!-- Home Section -->
-    <section id="home" class="hero">
+nav a:hover {
+    color: #60A5FA;
+}
 
-        <p class="tag">AVAILABLE FOR FREELANCE WORK</p>
+/* Hero */
 
-        <h1>
-            Hi, I'm <span>Livesh Sharma.</span>
-        </h1>
+.hero {
+    min-height: 520px;
+    padding: 120px 8%;
+    text-align: center;
+    background:
+    radial-gradient(circle at top, #1E3A8A, #090D18 65%);
+}
 
-        <h2>Aspiring Web Developer</h2>
+.tag {
+    display: inline-block;
+    color: #60A5FA;
+    border: 1px solid #2563EB;
+    padding: 10px 18px;
+    border-radius: 30px;
+    margin-bottom: 25px;
+    font-size: 12px;
+}
 
-        <p class="intro">
-            I create clean, modern and responsive
-            websites for businesses and individuals.
-        </p>
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
 
-        <a href="#projects" class="btn">
-            View My Work
-        </a>
+.hero h1 span {
+    color: #60A5FA;
+}
 
-        <a href="#contact" class="btn secondary">
-            Contact Me
-        </a>
+.hero h2 {
+    color: #94A3B8;
+    margin-bottom: 20px;
+}
 
-    </section>
+.intro {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    line-height: 1.7;
+    color: #CBD5E1;
+}
 
+.btn {
+    display: inline-block;
+    background: #2563EB;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin: 7px;
+    transition: 0.3s;
+}
 
-    <!-- About Section -->
-    <section id="about">
+.btn:hover {
+    background: #1D4ED8;
+    transform: translateY(-3px);
+}
 
-        <h2>About Me</h2>
+.secondary {
+    background: transparent;
+    border: 1px solid #64748B;
+}
 
-        <p>
-            I am a college student passionate about
-            programming and web development.
+/* Sections */
 
-            I enjoy creating websites and learning
-            new technologies to improve my skills.
+section:not(.hero) {
+    padding: 80px 8%;
+    text-align: center;
+}
 
-            My goal is to help businesses build
-            their online presence.
-        </p>
+section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
 
-    </section>
+#about p {
+    max-width: 700px;
+    margin: auto;
+    color: #94A3B8;
+    line-height: 1.9;
+}
 
+/* Skills */
 
-    <!-- Skills Section -->
-    <section id="skills">
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
 
-        <h2>My Skills</h2>
+.skill {
+    background: #1E293B;
+    border: 1px solid #334155;
+    padding: 25px 40px;
+    border-radius: 10px;
+    color: #60A5FA;
+    transition: 0.3s;
+}
 
-        <div class="skills-container">
+.skill:hover {
+    border-color: #3B82F6;
+    transform: translateY(-5px);
+}
 
-            <div class="skill">HTML5</div>
+/* Projects */
 
-            <div class="skill">CSS3</div>
+.project-card {
+    max-width: 500px;
+    margin: auto;
+    padding: 35px;
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
 
-            <div class="skill">JavaScript</div>
+.project-card h3 {
+    color: #60A5FA;
+    margin-bottom: 15px;
+}
 
-            <div class="skill">C Programming</div>
+.project-card p {
+    color: #CBD5E1;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
 
-        </div>
+.project-card a {
+    color: #60A5FA;
+    text-decoration: none;
+}
 
-    </section>
+/* Contact */
 
+#contact {
+    background: #111827;
+}
 
-    <!-- Projects Section -->
-    <section id="projects">
+#contact p {
+    color: #94A3B8;
+    margin-bottom: 25px;
+}
 
-        <h2>My Projects</h2>
+/* Footer */
 
-        <div class="project-card">
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #090D18;
+    color: #64748B;
+}
 
-            <h3>Bright Future Academy</h3>
+/* Mobile responsive */
 
-            <p>
-                A responsive educational website
-                created using HTML, CSS and JavaScript.
+@media (max-width: 600px) {
 
-                It includes course details,
-                navigation and contact features.
-            </p>
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
 
-            <a href="https://liveshbhargav62-sys.github.io/BRIGHT-FUTURE-ACADEMY/"
-               target="_blank">
-                View Live Project →
-            </a>
+    nav {
+        text-align: center;
+    }
 
-        </div>
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 14px;
+    }
 
-    </section>
+    .hero {
+        padding: 85px 20px;
+    }
 
+    .hero h1 {
+        font-size: 32px;
+    }
 
-    <!-- Contact Section -->
-    <section id="contact">
+    .hero h2 {
+        font-size: 21px;
+    }
 
-        <h2>Let's Work Together</h2>
+    section:not(.hero) {
+        padding: 60px 20px;
+    }
 
-        <p>
-            Have a website project in mind?
-            Feel free to contact me.
-        </p>
+    .skill {
+        width: 100%;
+    }
 
-        <a href="mailto:YOUR_EMAIL@gmail.com"
-           class="btn">
-            Email Me
-        </a>
+}
+.contact-info {
+    margin: 25px auto;
+    line-height: 2.5;
+}
 
-    </section>
+.contact-info a {
+    color: #60A5FA;
+    text-decoration: none;
+}
 
-
-    <!-- Footer -->
-    <footer>
-
-        <p>© 2026 Livesh Sharma. All Rights Reserved.</p>
-
-    </footer>
-
-</body>
-</html>
+.contact-info a:hover {
+    text-decoration: underline;
+}
