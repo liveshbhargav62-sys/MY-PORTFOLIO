@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #172554;
+    text-align: center;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 22px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #172554, #2563eb);
+    color: white;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #fbbf24;
+    color: #172554;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+section h2 {
+    margin-bottom: 25px;
+}
+
+.card, .project {
+    display: inline-block;
+    background: white;
+    padding: 25px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+.project {
+    max-width: 400px;
+}
+
+.project a {
+    display: inline-block;
+    margin-top: 15px;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .card {
+        display: block;
+    }
+}
